@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - Products</title>
+    <link rel="stylesheet" href="gridstyle.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            AURA •
+        </header>
+
+        <!-- Navbar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html" class="active">Products</a>
+        </nav>
+
+        <!-- Main Content -->
+       <main class="main-content">
+    <div class="card">
+        <h2>Our Catalog</h2>
+        <p>Browse products and details below.</p>
+        <!-- ใส่ style แบบนี้ที่รูปแรก -->
+        <img src="product1.jpg" alt="headphone" style="width: 100%; height: 220px; object-fit: cover; display: block;">
+    </div>
+
+    <div class="card">
+        <h2>Product Name</h2>
+        <p>Short description, price, and actions (add to cart, view details).</p>
+        <!-- ใส่ style แบบนี้ที่รูปสอง -->
+        <img src="product2.jpg" alt="product" style="width: 100%; height: 220px; object-fit: cover; display: block;">
+    </div>
+</main>
+
+        <!-- Sidebar / Register Form (ใช้ฟอร์มเดียวกันกับหน้า index) -->
+        <aside class="sidebar">
+            <h3>สมัครสมาชิก</h3>
+            <form>
+                <div class="form-group">
+                    <label>ชื่อ</label>
+                    <input type="text" placeholder="ชื่อจริง">
+                </div>
+                <div class="form-group">
+                    <label>นามสกุล</label>
+                    <input type="text" placeholder="นามสกุล">
+                </div>
+                <div class="form-group">
+                    <label>อีเมล</label>
+                    <input type="email" placeholder="example@domain.com">
+                </div>
+                <div class="form-group">
+                    <label>รหัสผ่าน</label>
+                    <input type="password" placeholder="อย่างน้อย 8 ตัวอักษร">
+                </div>
+                <div class="form-group">
+                    <label>ยืนยันรหัสผ่าน</label>
+                    <input type="password" placeholder="ยืนยันรหัสผ่าน">
+                </div>
+                <div class="form-group">
+                    <label>เบอร์โทรศัพท์</label>
+                    <input type="text" placeholder="08X-XXX-XXXX">
+                </div>
+
+                <div class="radio-group">
+                    <label style="display:block; font-weight:bold; margin-bottom:2px;">เพศ</label>
+                    <label><input type="radio" name="gender" value="male"> ชาย</label>
+                    <label><input type="radio" name="gender" value="female"> หญิง</label>
+                    <label><input type="radio" name="gender" value="other"> ไม่ระบุ</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> รับข่าวสาร</label>
+                    <label><input type="checkbox"> โปรโมชั่น</label>
+                    <label><input type="checkbox"> กิจกรรม</label>
+                </div>
+
+                <div class="form-group">
+                    <label>ประเภทสมาชิก</label>
+                    <select>
+                        <option value="normal">Normal</option>
+                        <option value="vip">VIP</option>
+                        <option value="premium">Premium</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" required> ยอมรับข้อกำหนดและเงื่อนไข</label>
+                </div>
+
+                <button type="submit" class="btn-submit">สมัครสมาชิก</button>
+                <div class="sidebar-footer">เราจะเก็บข้อมูลของคุณเป็นความลับ</div>
+            </form>
+        </aside>
+
+        <!-- Footer -->
+        <footer>
+            <div>© 2026 AURA Acoustics Ltd. All rights reserved.</div>
+            <div class="payment-icons">
+                <span class="payment-card">VISA</span>
+                <span class="payment-card">MC</span>
+                <span class="payment-card">PP</span>
+                <span class="payment-card">Pay</span>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
